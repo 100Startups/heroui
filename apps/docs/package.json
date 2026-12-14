@@ -50,7 +50,7 @@
     "lucide-react": "0.562.0",
     "m3-ripple": "1.1.3",
     "motion": "12.23.28",
-    "next": "16.3.6",
+    "next": "16.4.5",
     "next-mdx-remote": "6.0.0",
     "next-themes": "0.4.6",
     "nuqs": "2.10.1",
@@ -66,7 +66,7 @@
     "tailwind-variants": "3.3.1",
     "ts-morph": "27.0.2",
     "usehooks-ts": "3.1.1",
-    "zod": "4.6.5"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@heroui/standard": "workspace:*",
@@ -81,7 +81,7 @@
     "postcss": "8.5.28",
     "source-map-support": "0.5.21",
     "tailwindcss": "4.3.3",
-    "tar": "7.5.22",
+    "tar": "8.0.2",
     "typescript": "5.9.3",
     "vitest": "4.1.11"
   }
